@@ -11,5 +11,6 @@ You can use Facebook and YouTube servers, too.
 
 The default input resolution is set with the variables _SCREEN_WIDTH=1920_, _SCREEN_HEIGHT=1080_ and limited to 30 fps at 1080p. With input resolution less or equal 1280x720 pixels you can set the _INPUT_FRAMERATE=30_ variable to _INPUT_FRAMERATE=60_ fps in the output stream. The screen size is cropped about 3.5% to the safe area of a TV and upscaled to 1920x1980 (HD). If you use 60 fps and 1280x720, change the _DISPLAY_WIDTH=1920_ and _DISPLAY_HEIGHT=1080_ shell script variable to _DISPLAY_WIDTH=1280_, _DISPLAY_HEIGHT=720_. Doing so is very important or you use the default 30 fps.
 You can change the output bitrate in the script from the default 4.5 mbit/s up to 6 mbit/s or set it lower.
+(At the end of the gstreamer command is a comment for harddisk recording the stream parallel to the live stream.)
 
 Have fun!

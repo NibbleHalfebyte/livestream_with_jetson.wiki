@@ -1,12 +1,12 @@
-# Video Game Capture with a NVIDIA Jetson Nano: Internet live streaming and compressed recording
+# Video Game Capture with a [NVIDIA Jetson Nano](https://developer.nvidia.com/embedded/jetson-nano-developer-kit): Internet live streaming and compressed recording
 
 ## This script is to live stream captured video games to [Twitch TV](http://www.twitch.tv/). You need an payed Twitch account or Amazon Prime to stream. You can parallel record the stream to a storage device.
 
-### Streaming to [YouTube](http://www.youtube.com/) or [Facebook](http://www.facebook.com/) should work, too. But you will have to modify the script on your own. The script makes use of Gstreamer and the RTMP protocol for network transfer. So every ingest server provider with RTMP should work.
+### Streaming to [YouTube](http://www.youtube.com/) or [Facebook](http://www.facebook.com/) should work, too. But you will have to modify the script on your own. The script makes use of [GStreamer](http://gstreamer.freedesktop.org/) and the RTMP protocol for network transfer. So every ingest server provider with RTMP should work.
 
-For first steps you will need a NVDIA Jetson Nano 4 GB with preinstalled, hardware accelerated GStreamer. I used JetPack 4.5.1, and a 15 bucks Macro Silicon HDMI to USB video capture stick. Other HDMI capture devices, CSI2 camera connector or USB and USB sound cards, which are supported by Video 4 Linux 2 on Ubuntu Linux 18.04, may work (at your own risk).
+For first steps you will need a [NVIDIA Jetson Nano](http://developer.nvidia.com/embedded/jetson-nano-developer-kit) 4 GB with preinstalled, hardware accelerated GStreamer. I used JetPack 4.5.1, and a 15 bucks [Macro Silicon video capture HDMI to USB stick](https://www.amazon.com/Capture-Record-Camcorder-Broadcasting-Streaming/dp/B08BHYYSVN/ref=bmx_3?pd_rd_w=v5f3W&pf_rd_p=c56dadeb-1250-4595-be05-dacedfb0eeb2&pf_rd_r=SACQH2AB4MSA6QVS49P4&pd_rd_r=7e799caa-dd48-40a1-a9e3-371e6dc675e6&pd_rd_wg=oem3H&pd_rd_i=B08BHYYSVN&psc=1). Other HDMI capture devices, [CSI-2](https://toshiba.semicon-storage.com/eu/semiconductor/product/interface-bridge-ics-for-mobile-peripheral-devices/hdmir-interface-bridge-ics/detail.TC358743XBG.html) camera connector or [USB](http://en.wikipedia.org/wiki/USB) and USB sound cards, which are supported by [Video for Linux 2](http://linuxtv.org/downloads/v4l-dvb-apis/) on [Ubuntu](https://ubuntu.com/) [Linux](http://www.linux.org/) 18.04, may work (at your own risk).
 
-For sound in and out you could use the Behringer UCA202 and plug in the game console, a mixer or whatever you want. It works out of the box with the NVIDIA Jetson Nano.
+For sound in and out you could use the [Behringer UCA202](http://www.behringer.com/product.html?modelCode=P0484) and plug in the game console, a mixer or whatever you want. It works out of the box with the [NVIDIA Jetson Nano](http://developer.nvidia.com/embedded/jetson-nano-developer-kit).
 
 A Raspberry Pi 3b+ Micro-USB power supply will work, but it's better you buy a power supply with barrel jack (5.5 mm outside, 2.1 mm inside, 5 Volt, equal or greater 3 Ampere). Don't disable the WiFi power management of the Intel 8265AC M.2 WiFi module of the Jetson Nano without a heat sink on the WiFi module!
 
@@ -21,7 +21,7 @@ If you use the Behringer UCA202 or other devices, you can list the name of the a
 The audio inputs for the Behringer and other devices:
 `pacmd list-sources | grep -e 'index:' -e device.string -e 'name:'`
 
-When you use an usb sound card don't forget to mute the Macro Silicon usb audio device or better disable it in ALSA or Pulsaudio.
+When you use an usb sound card don't forget to mute the Macro Silicon usb audio device or better disable it in [ALSA](http://en.wikipedia.org/wiki/Advanced_Linux_Sound_Architecture) or [Pulseaudio](http://www.freedesktop.org/wiki/Software/PulseAudio/).
 
 Open a xterminal from your desktop on the Jetson Nano and clone the GitHub repository with:
 
@@ -39,7 +39,7 @@ Now you can check again with `ls -al`, if it's executable and run it with:
 
 `./livestream_with_jetson.sh`
 
-The script will ask you a few question. Keep your stream key from your [Twitch Login](https://www.twitch.tv/login) ready and enter it if you'll be questioned. The script will save it into a configuration directory in your home directory with the path `~/.config/livestream_with_jetson_conf/`. You will find all important files, which this script generates in this directory.
+The script will ask you a few question. Keep your [stream key](https://dashboard.twitch.tv/settings/channel) read from your [Twitch Login](https://www.twitch.tv/login) and enter it if you'll be questioned. The script will save it into a configuration directory in your home directory with the path `~/.config/livestream_with_jetson_conf/`. You will find all important files, which this script generates in this directory.
 
 Next the script will ask you to choose an ingest server in your area from a list. Enter the number of the server you want to use. You can find the list in the configuration directory, if you want to modify it. The file is named `ingest_server.lst`. It's copy and pasta text out of the browser, without empty lines, from [Twitch Status](http://twitchstatus.com/). The server will be saved for future use.
 
@@ -47,9 +47,9 @@ In the next dialog you can proceed with the default settings or add and save pre
 
 After all you can start your live stream. Follow the text. When the video pipeline runs a onscreen overlay (For fail safe and the sake of speed.) will appear with the picture from the Video for Linux input source, normally `/dev/video0`.
 
-If you have problems, quit the script, unplug and replug your USB to HDMI frame grabber or do a reboot in the worst case.
+If you have problems, quit the script, unplug and replug your USB to [HDMI](http://en.wikipedia.org/wiki/HDMI) frame grabber or do a reboot in the worst case.
 Don't use 60 frames per second with USB 2.0 frame grabber. The USB 2.0 port is limited in bandwidth! The script will set the frame rate always, no difference if video input or output, to the frame rate of the video stream.
-You can't change contrast, brightness, saturation and hue of the video in the pipeline. I tried it, but it didn't work with my frame grabber. To solve this you can use a some kind of consumer av electronics with an video equalizer.
+You can't change contrast, brightness, saturation and hue of the video in the pipeline. I tried it, but it didn't work with my frame grabber. To solve this you can use a some kind of consumer [av electronics](https://en.wikipedia.org/wiki/AV_receiver) with an video equalizer.
 
 Have fun!
 

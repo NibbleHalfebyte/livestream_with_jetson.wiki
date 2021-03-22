@@ -10,7 +10,7 @@ For sound in and out you could use the [Behringer UCA202](http://www.behringer.c
 
 A Raspberry Pi 3b+ Micro-USB power supply will work, but it's better you buy a power supply with barrel jack (5.5 mm outside, 2.1 mm inside, 5 Volt, equal or greater 3 Ampere). Don't disable the WiFi power management of the Intel 8265AC M.2 WiFi module of the Jetson Nano without a heat sink on the WiFi module!
 
-Add at the end of the _default.pa_ file for Pulseaudio in _/etc/pulse_ directory this line to remap the 96KHz PCM mono sound output (stereo encoded in mono) to a pulseaudio stereo source. Change _master=alsa_input.usb-MACROSILICON_USB_Video-02.analog-mono_ to fit with your MacroSilicon 2109 usb stick.
+Add at the end of the _default.pa_ file for Pulseaudio in _/etc/pulse_ directory this line to remap the 96KHz PCM mono sound output (stereo encoded in mono) to a Pulseaudio stereo source. Change _master=alsa_input.usb-MACROSILICON_USB_Video-02.analog-mono_ to fit with your MacroSilicon 2109 usb stick.
 
 `load-module module-remap-source source_name=macrosilicon-reverse-stereo master=alsa_input.usb-MACROSILICON_USB_Video-02.analog-mono channels=2 master_channel_map=front-right,front-left channel_map=front-left,front-right`
 

@@ -47,6 +47,10 @@ Next the script will ask you to choose an ingest server in your area from a list
 
 In the next dialog you can proceed with the default settings or add and save presets for future use of different video input and output resolutions and recording etc. This would come handy, if you have different game consoles with different output resolutions. You can also crop the border of the input signal about 3.5% to get rid of NTSC/PAL borders.
 
+You can add a background image in JPEG format. It must be named, e. g. _<your image name>.0000.jpg_ or _<your image name>-000.jpg_. Use the full path to the directory, when the script asks, don't use '~' as shortcut for your home directory!
+After that you'll be asked about the filename. You must use a fprint compatible format. If your background image has the name _background.0000.jpg_ e. g., you must write _background.%04d.jpg_ into the script! _%04_ are the number of digits with zero.
+You have the option to create a folder with a sequence of jpeg images for an background animation. The naming convention is like above, e. g. image.0000.jpg, image.0001.jpg, image.0002.jpg, etc.
+
 After all you can start your live stream. Follow the text. When the video pipeline runs onscreen overlays (For fail safe and the sake of speed.) will appear with the picture from the Video for Linux input sources, normally `/dev/video0` and `/dev/video1`.
 
 If you have problems, quit the script, unplug and replug your USB to [HDMI](http://en.wikipedia.org/wiki/HDMI) frame grabber or do a reboot in the worst case.

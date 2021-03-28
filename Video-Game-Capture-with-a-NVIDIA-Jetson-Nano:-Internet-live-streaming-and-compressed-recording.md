@@ -53,6 +53,8 @@ You have the option to create a folder with a sequence of jpeg images for an bac
 
 After all you can start your live stream. Follow the text. When the video pipeline runs onscreen overlays (For fail safe and the sake of speed.) will appear with the picture from the Video for Linux input sources, normally `/dev/video0` and `/dev/video1`.
 
+I tested successfully live streaming with the HDMI Video Capture USB stick, Macro Silicon 2109 ([for example these once](https://youtu.be/daS5RHVAl2U)), a not very expensive Behringer UCA202 and Logitech C270 usb webcam.
+
 If you have problems, quit the script, unplug and replug your USB to [HDMI](http://en.wikipedia.org/wiki/HDMI) frame grabber or do a reboot in the worst case.
 
 You can't change contrast, brightness, saturation and hue of the video in the pipeline, but it's on the todo list. To solve this temporary you can use a some kind of consumer [av electronics](https://en.wikipedia.org/wiki/AV_receiver) with an video equalizer.

@@ -8,6 +8,8 @@ For first steps you will need a [NVIDIA Jetson Nano](http://developer.nvidia.com
 
 For sound in and out you could use the [Behringer UCA202](http://www.behringer.com/product.html?modelCode=P0484) and plug in the game console, a mixer or whatever you want. It works out of the box with the [NVIDIA Jetson Nano](http://developer.nvidia.com/embedded/jetson-nano-developer-kit).
 
+The webcam I used is a 30 bucks Logitech C270 with MJPEG video out over USB. The usb webcam must support 16:9 video formats.
+
 A Raspberry Pi 3b+ Micro-USB power supply will work, but it's better you buy a power supply with barrel jack (5.5 mm outside, 2.1 mm inside, 5 Volt, equal or greater 3 Ampere). For magnetic hard disk drives you must use a 20 Watts power supply (, 5 Volt, 4 Ampere,) or more! Don't disable the WiFi power management of the Intel 8265AC M.2 WiFi module of the Jetson Nano without a heat sink on the WiFi module!
 
 Add at the end of the _default.pa_ file for Pulseaudio in _/etc/pulse_ directory this line to remap the 96KHz PCM mono sound output (stereo encoded in mono) to a Pulseaudio stereo source. Change _master=alsa_input.usb-MACROSILICON_USB_Video-02.analog-mono_ to fit with your MacroSilicon 2109 usb stick.
@@ -45,15 +47,13 @@ Next the script will ask you to choose an ingest server in your area from a list
 
 In the next dialog you can proceed with the default settings or add and save presets for future use of different video input and output resolutions and recording etc. This would come handy, if you have different game consoles with different output resolutions. You can also crop the border of the input signal about 3.5% to get rid of NTSC/PAL borders.
 
-After all you can start your live stream. Follow the text. When the video pipeline runs a onscreen overlay (For fail safe and the sake of speed.) will appear with the picture from the Video for Linux input source, normally `/dev/video0`.
+After all you can start your live stream. Follow the text. When the video pipeline runs onscreen overlays (For fail safe and the sake of speed.) will appear with the picture from the Video for Linux input sources, normally `/dev/video0` and `/dev/video1`.
 
 If you have problems, quit the script, unplug and replug your USB to [HDMI](http://en.wikipedia.org/wiki/HDMI) frame grabber or do a reboot in the worst case.
-Don't use 60 frames per second with USB 2.0 frame grabber. The USB 2.0 port is limited in bandwidth! The script will set the frame rate always, no difference if video input or output, to the frame rate of the video stream.
-You can't change contrast, brightness, saturation and hue of the video in the pipeline. I tried it, but it didn't work with my frame grabber. To solve this you can use a some kind of consumer [av electronics](https://en.wikipedia.org/wiki/AV_receiver) with an video equalizer.
+
+You can't change contrast, brightness, saturation and hue of the video in the pipeline, but it's on the todo list. To solve this temporary you can use a some kind of consumer [av electronics](https://en.wikipedia.org/wiki/AV_receiver) with an video equalizer.
 
 Have fun!
 
 **Todo list:**
-* Support for a webcam or second frame grabber
-* Video compositing with the NVIDIA Gstreamer plugin
-* Picture in picture compositing
+Color correction

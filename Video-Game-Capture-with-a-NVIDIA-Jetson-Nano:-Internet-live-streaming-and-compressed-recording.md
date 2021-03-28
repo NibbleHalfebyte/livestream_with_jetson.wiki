@@ -41,6 +41,7 @@ Now you can check again with `ls -al`, if it's executable and run it with:
 
 `./livestream_with_jetson.sh`
 
+If you use a new version of the script, it's important to delete _videoconfig.cfg_ in _.config/livestream_with_jetson_conf/_ of your home directory of your user account.
 The script will ask you a few question. Keep your [stream key](https://dashboard.twitch.tv/settings/channel) read from your [Twitch Login](https://www.twitch.tv/login) and enter it if you'll be questioned. The script will save it into a configuration directory in your home directory with the path `~/.config/livestream_with_jetson_conf/`. You will find all important files, which this script generates in this directory.
 
 Next the script will ask you to choose an ingest server in your area from a list. Enter the number of the server you want to use. You can find the list in the configuration directory, if you want to modify it. The file is named `ingest_server.lst`. It's copy and pasta text out of the browser, without empty lines, from [Twitch Status](http://twitchstatus.com/). The server will be saved for future use.
@@ -57,7 +58,7 @@ After all you can start your live stream. Follow the text. When the video pipeli
 
 I tested successfully live streaming with the HDMI Video Capture USB stick, Macro Silicon 2109 ([for example these once](https://youtu.be/daS5RHVAl2U)), a not very expensive Behringer UCA202 and Logitech C270 usb webcam.
 
-If you have problems, quit the script, unplug and replug your USB to [HDMI](http://en.wikipedia.org/wiki/HDMI) frame grabber or do a reboot in the worst case.
+If you have problems or installed a new version of this script delete in directory _.config/livestream_with_jetson_conf/_ the _videoconfig.cfg_. Other options are quit the script, unplug and replug your USB to [HDMI](http://en.wikipedia.org/wiki/HDMI) frame grabber or do a reboot in the worst case.
 
 You can't change contrast, brightness, saturation and hue of the video in the pipeline, but it's on the todo list. To solve this temporary you can use a some kind of consumer [av electronics](https://en.wikipedia.org/wiki/AV_receiver) with an video equalizer.
 

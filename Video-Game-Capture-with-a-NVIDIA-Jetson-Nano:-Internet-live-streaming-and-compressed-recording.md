@@ -1,5 +1,5 @@
 # Video Game Capture with a [NVIDIA Jetson Nano](https://developer.nvidia.com/embedded/jetson-nano-developer-kit): Internet live streaming and compressed recording
-
+![NVIDIA Jetson Nano Developer Kit](https://developer.nvidia.com/sites/default/files/akamai/embedded/images/jetsonNano/JetsonNano-DevKit_Front-Top_Right_trimmed.jpg)
 ## This script is to live stream captured video games to [Twitch TV](http://www.twitch.tv/). You need an payed Twitch account or Amazon Prime to stream. You can parallel record the stream to a storage device.
 
 ### Streaming to [YouTube](http://www.youtube.com/) or [Facebook](http://www.facebook.com/) should work, too. But you will have to modify the script on your own. The script makes use of [GStreamer](http://gstreamer.freedesktop.org/) and the RTMP protocol for network transfer. So every ingest server provider with RTMP should work.
@@ -50,6 +50,8 @@ In the next dialog you can proceed with the default settings or add and save pre
 You can add a background image in JPEG format. It must be named, e. g. _<your image name>.0000.jpg_ or _<your image name>-000.jpg_. Use the full path to the directory, when the script asks, don't use '~' as shortcut for your home directory!
 After that you'll be asked about the filename. You must use a fprint compatible format. If your background image has the name _background.0000.jpg_ e. g., you must write _background.%04d.jpg_ into the script! _%04_ are the number of digits with zero.
 You have the option to create a folder with a sequence of jpeg images for an background animation. The naming convention is like above, e. g. image.0000.jpg, image.0001.jpg, image.0002.jpg, etc.
+
+If you have an USB3 pocket hard disk or stick you can record your stream. Enter the full path to the directory where you want to save your files, if you asked by the shell script. The files will be saved with date and time in the name.
 
 After all you can start your live stream. Follow the text. When the video pipeline runs onscreen overlays (For fail safe and the sake of speed.) will appear with the picture from the Video for Linux input sources, normally `/dev/video0` and `/dev/video1`.
 

@@ -25,6 +25,8 @@ The audio inputs for the Behringer and other devices:
 
 When you use an usb sound card don't forget to mute the Macro Silicon usb audio device or better disable it in [ALSA](http://en.wikipedia.org/wiki/Advanced_Linux_Sound_Architecture) or [Pulseaudio](http://www.freedesktop.org/wiki/Software/PulseAudio/).
 
+**IMPORTANT: Please, delete the file _videoconfig.cfg_ in _.config/livestream_with_jetson_ in your home directory, if you've installed a new version of the script!**
+
 Open a xterminal from your desktop on the Jetson Nano and clone the GitHub repository with:
 
 `git clone https://github.com/NibbleHalfebyte/livestream_with_jetson.git`
@@ -63,6 +65,3 @@ If you have problems or installed a new version of this script delete in directo
 You can't change contrast, brightness, saturation and hue of the video in the pipeline, but it's on the todo list. To solve this temporary you can use a some kind of consumer [av electronics](https://en.wikipedia.org/wiki/AV_receiver) with an video equalizer.
 
 Have fun!
-
-**Todo list:**
-Color correction

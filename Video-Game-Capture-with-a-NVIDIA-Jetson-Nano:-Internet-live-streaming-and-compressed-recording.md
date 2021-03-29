@@ -25,6 +25,8 @@ The audio inputs for the Behringer and other devices:
 
 When you use an usb sound card don't forget to mute the Macro Silicon usb audio device or better disable it in [ALSA](http://en.wikipedia.org/wiki/Advanced_Linux_Sound_Architecture) or [Pulseaudio](http://www.freedesktop.org/wiki/Software/PulseAudio/).
 
+**IMPORTANT: Please, delete the file _videoconfig.cfg_ in _.config/livestream_with_jetson_ in your home directory, if you've installed a new version of the script!**
+
 Open a xterminal from your desktop on the Jetson Nano and clone the GitHub repository with:
 
 `git clone https://github.com/NibbleHalfebyte/livestream_with_jetson.git`
@@ -52,6 +54,8 @@ You can add a background image in JPEG format. It must be named, e. g. _<your im
 After that you'll be asked about the filename. You must use a fprint compatible format. If your background image has the name _background.0000.jpg_ e. g., you must write _background.%04d.jpg_ into the script! _%04_ are the number of digits with zero.
 You have the option to create a folder with a sequence of jpeg images for an background animation. The naming convention is like above, e. g. image.0000.jpg, image.0001.jpg, image.0002.jpg, etc.
 
+Next are picture settings and webcam settings for the image. You can adjust brightness, contrast, saturation and hue of the image and some other settings for the webcam. My Logitech C270 webcam does change nothing, when I set brightness and other values, but with the newer models it should work.
+
 If you have an USB3 pocket hard disk or stick you can record your stream. Enter the full path to the directory where you want to save your files, if you asked by the shell script. The files will be saved with date and time in the name.
 
 After all you can start your live stream. Follow the text. When the video pipeline runs onscreen overlays (For fail safe and the sake of speed.) will appear with the picture from the Video for Linux input sources, normally `/dev/video0` and `/dev/video1`.
@@ -60,9 +64,4 @@ I tested successfully live streaming with the HDMI Video Capture USB stick, Macr
 
 If you have problems or installed a new version of this script delete in directory _.config/livestream_with_jetson_conf/_ the _videoconfig.cfg_. Other options are quit the script, unplug and replug your USB to [HDMI](http://en.wikipedia.org/wiki/HDMI) frame grabber or do a reboot in the worst case.
 
-You can't change contrast, brightness, saturation and hue of the video in the pipeline, but it's on the todo list. To solve this temporary you can use a some kind of consumer [av electronics](https://en.wikipedia.org/wiki/AV_receiver) with an video equalizer.
-
 Have fun!
-
-**Todo list:**
-Color correction

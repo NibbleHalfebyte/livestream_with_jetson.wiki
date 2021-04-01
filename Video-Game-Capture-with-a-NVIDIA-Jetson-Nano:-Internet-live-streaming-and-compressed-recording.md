@@ -52,7 +52,8 @@ In the next dialog you can proceed with the default settings or add and save pre
 
 You can add a background image in JPEG format. It must be named, e. g. _<your image name>.0000.jpg_ or _<your image name>-000.jpg_. Use the full path to the directory, when the script asks, don't use '~' as shortcut for your home directory!
 After that you'll be asked about the filename. You must use a fprint compatible format. If your background image has the name _background.0000.jpg_ e. g., you must write _background.%04d.jpg_ into the script! _%04_ are the number of digits with zero.
-You have the option to create a folder with a sequence of jpeg images for an background animation. The naming convention is like above, e. g. image.0000.jpg, image.0001.jpg, image.0002.jpg, etc.
+You have the option to create a folder with a sequence of jpeg images for an background animation. The naming convention is like above, e. g. image.0000.jpg, image.0001.jpg, image.0002.jpg, etc. The background jpeg picture sequence runs with 30 frames per second.
+(Your image has the name _image.0000.jpg_, then you must type _image.%04d.jpg_ into the dialog of the script!)
 
 Next are picture settings and webcam settings for the image. You can adjust brightness, contrast, saturation and hue of the image and some other settings for the webcam. My Logitech C270 webcam does change nothing, when I set brightness and other values, but with the newer models it should work.
 

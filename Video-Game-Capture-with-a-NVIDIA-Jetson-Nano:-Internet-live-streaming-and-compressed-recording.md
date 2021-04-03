@@ -2,7 +2,7 @@ Stream video games live with this Linux script to Twitch (or YouTube with some m
 
 You need a NVIDIA Jetson Nano 4GB with display, keyboard and running XServer. Flash a SD card (>32 GB) with Jetpack 4.5.1 Ubuntu 18.04 Linux for Jetson Nano. All you need is included in Jetpack 4.5.1. Next you need a USB sound card with some adapters, a Macro Silicon 2109 HDMI2USB stick for around 15 $/€, a Logitech C270 or better webcam with MJPEG video support and a USB3 memory stick or hard drive for recording (optional). A USB3 hub is a good investment, because the Jetson Nano 4 GB has only four USB3 inputs. **Very important: Don't forget to buy a 5.5 mm, 2.15 mm barrel jack power supply with minimal 5 Volt, 4 Ampere, (20 Watt,) when you try to use magnetic hard disc drives!**
 
-List of equipment and tested:
+**List of equipment and tested:**
 * NVIDIA Jetson Nano (4GB) with Jetpack 4.5.1 on SD card
 * Macro Silicon 15 $/€ 2109 HDMI2USB video capture stick
 * Behringer UCA 202 USB sound card (with external TOS too stereo Cinch or HDMI too Stereo Cinch extractor)

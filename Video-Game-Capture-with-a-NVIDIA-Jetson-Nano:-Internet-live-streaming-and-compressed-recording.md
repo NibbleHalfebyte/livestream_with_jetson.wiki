@@ -23,4 +23,18 @@ In the next dialog the script asks you about _START_, _change_ or _quit_. You se
 
 When you choose _change_ you see a list of presets (scroll up to see all or change the size of the window). The standard preset is figure one with 1920x1080p video in and 1920x1080p@30 video out to the ingest server. Figure one can't be deleted. Write figure _2_ (see _2) NEW (Create a new preset)_ in the text window) to create a new preset (video configuration). By writing _DELETE_ and pressing return or enter you can delete the current preset you've been switched to (See the number in the the text line _Your current configuration is set to no._.). By typing a number from the preset list and return (or enter) you can change to this preset.
 
+The first question for a new preset is your main video input or frame grabber. In Linux every hardware device has a file in the directory structure in the `/dev` directory. Read the script text and check if the `/dev/video*` (* number) is your HDMI to USB capture stick. Write yes, if so or write the path into the script. E. g. `/dev/video0`, if your webcam is _/dev/video1_ or in case you use more than one frame grabber device.
+
+Choose a figure from the table of possible input resolutions and press return (or enter). You can choose between 16 to 9 and 4 to 3 aspect ratio for old gaming consoles.
+If you use analog video input converted to HDMI with a converter you must crop the border of the video signal. Choose _YES_ or _no_ for cropping the border of the screen about 3.5%.
+
+Next you can choose between 1080p30 or 720p30 highly compressed H.264 video out to the ingest server. 1080p will be transmitted with 4.5 mbits and 720p with 3.5 mbits.
+
+In the next dialog you will be asked about brightness, contrast, saturation and hue of the capture input. The image may be to dark with the cheap Macro Silicon 2109 frame grabber.
+
+I prefer (Macro Silicon 2109 15 bucks capture stick):
+* brightness=-3 (default is too dark)
+* contrast=148 (default)
+* saturation=173 (default is too high)
+* hue=0
 

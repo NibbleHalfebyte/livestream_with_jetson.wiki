@@ -7,5 +7,8 @@ You need a NVIDIA Jetson Nano 4GB with display, keyboard and running X-Server. F
 * Macro Silicon 15 $/€ 2109 HDMI2USB video capture stick
 * Behringer UCA 202 USB sound card (with external TOS too stereo Cinch or HDMI too Stereo Cinch extractor)
 * Logitech C270 USB webcam (or better with MJPEG support)
+* A video gaming device with up to 1080p output (PC, Xbox One, Xbox 360, Xbox, Playstation 1/2/3/4, Sega, Nintendo)
+* optional, analog video to HDMI converters
 * optional, Intel 8265NGW WiFi Key-E M.2 module (others won't work with Ubuntu 18.04)
 
+If you got everything plugged and together, log into your Jetson Nano. Create a user account with a home directory. Open an xterminal (or command line window) and enter, `git clone https://github.com/NibbleHalfebyte/livestream_with_jetson.git`, which will download the shell script into the directory `/home/<your user>/livestream_with_jetson`

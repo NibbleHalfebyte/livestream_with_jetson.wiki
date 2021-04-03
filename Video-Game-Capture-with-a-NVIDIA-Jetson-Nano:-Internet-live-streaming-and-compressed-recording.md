@@ -36,5 +36,10 @@ I prefer (Macro Silicon 2109 15 bucks capture stick):
 * brightness=-3 (default is too dark)
 * contrast=148 (default)
 * saturation=173 (default is too high)
-* hue=0
+* hue=0 (default)
+
+You will see 20 seconds the video signal from the capture card in an full screen overlay. Please, be patient. After, you can write _ok_ or re-_adjust_ the image. That's a little bit time consuming, because what you see on screen can vary with the result you see streamed on Twitch! Note values you think they are ok. And, be careful if you try to edit the values with an text editor directly in the _videoconfig.cfg_ file!
+
+Now you are asked about a border around your main video from the frame grabber and a background picture. The default background is in any case this black JPEG picture, which came with the download from Github. If you try _yes_, enter the full path to a directory with the custom background, mostly `/home/<your username>/Pictures` (Don't use the tilde '~' short cut for the file path!). The filename of the image should include zeros, like picture-0000.jpg or image.000.jpg. Rename your image file. The image should have a HD/HD Ready format, 1080p/720p e. g. The filename you have to enter now differs from the real filename! Your image file has the name `image-0000.jpg`, then you must write into the scripts dialog for the filename `image-%04d.jpg`! That is very important!
+
 

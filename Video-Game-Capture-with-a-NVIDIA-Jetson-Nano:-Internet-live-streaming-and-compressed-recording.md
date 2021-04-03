@@ -46,7 +46,7 @@ The next thing are the webcam settings. Read the devices list in the text and se
 The next dialog will adjust the cameras brightness and so on like before for the frame grabber. The picture adjustments won't work with the Logitech C270 (for me). With newer Logitech webcams it should work. You will see 20 seconds an onscreen overlay with the camera video.
 Write _ok_ into the text line to accept or _adjust_ for re-adjustment of the camera settings.
 
-After that you will be asked to record your live stream to disc or memory stick. Try _no_ or _YES_. With _YES_ you'll be asked about the full path to the recording directory, e. g. _/media/<your username>/<your storage name>/<your storage directory>_.
+After that you will be asked to record your live stream to disc or memory stick. Try _no_ or _YES_. With _YES_ you'll be asked about the full path to the recording directory, e. g. `/media/<your username>/<your storage name>/<your storage directory>`.
 
 Be patient. Write the correct path to the recording directory. If you make a mistake, you can only delete the wrong preset and redo a new one. **Don't use CTRL+C to exit the script in the preset configuration!** **This will end in a corrupted _videoconfig.cfg_ file!**
 

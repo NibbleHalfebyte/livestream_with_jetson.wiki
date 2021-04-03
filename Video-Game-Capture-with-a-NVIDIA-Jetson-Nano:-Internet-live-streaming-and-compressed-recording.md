@@ -42,4 +42,17 @@ You will see 20 seconds the video signal from the capture card in an full screen
 
 Now you are asked about a border around your main video from the frame grabber and a background picture. The default background is in any case this black JPEG picture, which came with the download from Github. If you try _yes_, enter the full path to a directory with the custom background, mostly `/home/<your username>/Pictures` (Don't use the tilde '~' short cut for the file path!). The filename of the image should include zeros, like picture-0000.jpg or image.000.jpg. Rename your image file. The image should have a HD/HD Ready format, 1080p/720p e. g. The filename you have to enter now differs from the real filename! Your image file has the name `image-0000.jpg`, then you must write into the scripts dialog for the filename `image-%04d.jpg`! **This is very important!** Or, another example. Your image filename is `cup.000.jpg`, then the name in the script must be `cup.%03d.jpg`! This is because the image is looped with 30 frames per second and you can do more. You can use sequences of JPEG images, numbered e. g. _sofa-0000.jpg_, _sofa-0001.jpg_, _sofa-0002.jpg_..., which will give an background animation played in a row in an endless loop starting with image zero. (In this sofa you must type _sofa-%04d.jpg_ into the scripts dialog.)
 
+The next thing are the webcam settings. Read the devices list in the text and set the path to the webcam, e. g. `/dev/video1` in the most cases, or type _yes_. Choose a lower resolution for the web cam. The resolution in the video stream is scaled down to 480x270p@30 picture in picture for 1080p output. Now choose the figure in the list for the camera pip position. You can choose between the four screen corners.
+The next dialog will adjust the cameras brightness and so on like before for the frame grabber. The picture adjustments won't work with the Logitech C270 (for me). With newer Logitech webcams it should work. You will see 20 seconds an onscreen overlay with the camera video.
+Write _ok_ into the text line to accept or _adjust_ for re-adjustment of the camera settings.
 
+After that you will be asked to record your live stream to disc or memory stick. Try _no_ or _YES_. With _YES_ you'll be asked about the full path to the recording directory, e. g. _/media/<your username>/<your storage name>/<your storage directory>_.
+
+Be patient. Write the correct path to the recording directory. If you make a mistake, you can only delete the wrong preset and redo a new one. **Don't use CTRL+C to exit the script in the preset configuration!** **This will end in a corrupted _videoconfig.cfg_ file!**
+
+The script will switch to the newly created preset. You can also switch to another preset at this point.
+
+Type _START_ to begin with the live stream. Be patient, you will see an onscreen overlay of your webcam. Write _ok_, last chance to get the webcam into position, or _quit_ for exiting the script. You will see next a full screen window with the video from the frame grabber. The video stutters and will take 10 seconds. Please, be patient. It's to reset the video pipeline of GStreamer!
+Last, you'll be asked to _START_ or _quit_ the live stream. Your chance or your last for career as newbie.
+
+Have fun!

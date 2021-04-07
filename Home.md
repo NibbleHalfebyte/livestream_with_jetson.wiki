@@ -1,6 +1,6 @@
 # Video Game Capture with a NVIDIA Jetson Nano: Internet live streaming and compressed recording
 
-![Livestream with Jetson Rig](https://scontent-frt3-1.xx.fbcdn.net/v/t1.6435-9/170026888_1664290063959251_8379130102761248839_n.jpg?_nc_cat=102&ccb=1-3&_nc_sid=0debeb&_nc_ohc=9zdgWlYZ7PwAX_rUsFa&_nc_ht=scontent-frt3-1.xx&oh=9087833a8ba238efe07e63ea6e25ebc3&oe=60927087)
+![Livestream with Jetson Rig](http://scontent-frt3-1.xx.fbcdn.net/v/t1.6435-9/170026888_1664290063959251_8379130102761248839_n.jpg?_nc_cat=102&ccb=1-3&_nc_sid=0debeb&_nc_ohc=9zdgWlYZ7PwAX_rUsFa&_nc_ht=scontent-frt3-1.xx&oh=9087833a8ba238efe07e63ea6e25ebc3&oe=60927087)
 
 Stream video games live with this [Linux](http://www.linux.org/) script to [Twitch TV](http://www.twitch.tv/) (or [YouTube](http://www.youtube.com/) with some modifications) and capture the video on usb memory stick or usb hard drive. This script is written for [NVIDIA Jetson Nano](http://developer.nvidia.com/embedded/jetson-nano-developer-kit) and makes use of the NVENC, NVJPEG hardware decoder and encoder units of the Jetson Nano. It captures any video game content from 480p to 1080p and encodes it into high quality H.264 video with 1080p@30 or 720p@30, AAC sound, into a Flash video container with a bandwidth of 4.5 mbits or 3.5 mbits for transfer to an ingest server.
 

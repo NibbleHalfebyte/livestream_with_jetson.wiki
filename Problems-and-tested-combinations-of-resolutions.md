@@ -49,4 +49,19 @@ You will only see the test image of the Macro Silicon 2109 and no camera picture
 * video in 1920x1080 - background border, video out 1920x1080, cam 1280x720 - bottom left
 * video in 1920x1080 - background border, video out 1920x1080, cam 1280x720 - bottom right
 -
+* video in 1920x1080 - background border, video out 1920x1080, cam 1024x576 - top left
+* video in 1920x1080 - background border, video out 1920x1080, cam 1024x576 - top right
+* video in 1920x1080 - background border, video out 1920x1080, cam 1024x576 - bottom left
+* video in 1920x1080 - background border, video out 1920x1080, cam 1024x576 - bottom right
+-
+* video in 1920x1080 - background border, video out 1920x1080, cam 960x544 - top left
+* video in 1920x1080 - background border, video out 1920x1080, cam 960x544 - top right
+* video in 1920x1080 - background border, video out 1920x1080, cam 960x544 - bottom left
+* video in 1920x1080 - background border, video out 1920x1080, cam 960x544 - bottom right
+-
+* video in 1920x1080 - background border, video out 1920x1080, cam 640x360 - top left
+* video in 1920x1080 - background border, video out 1920x1080, cam 640x360 - top right
+* video in 1920x1080 - background border, video out 1920x1080, cam 640x360 - bottom left
+* video in 1920x1080 - background border, video out 1920x1080, cam 640x360 - bottom right
+-
 * video in 720x480 - 3.5% border crop - background, video out 1920x1080, cam 640x360 - bottom left

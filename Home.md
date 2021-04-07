@@ -65,9 +65,3 @@ Have fun!
 The Ubuntu version for Jetson Nano has power savings enabled, because most people built edge applications and robots with it. To unlock the full CPU speed you must switch the power mode to MAXN. (Top left corner of the deskop, where you see NVIDIA symbol in the top menu bar.) It's better to run `jetson_clocks` from the commandline to disable dynamic clocking of the CPU, GPU and accelerator units. You can put it into a start up script `/etc/rc.local` to run it after every reboot.
 **Don't do any other task with the Jetson Nano**, when you run _livestream_with_jetson.sh_. It's an embedded computer and has not much more CPU compute power than a Raspberry Pi (4x1.5 GHz ARM Cortex). The only difference are the 128 CUDA GPU cores and the NVENC, NVDEC, NVJPEG co-processing units. The main task of the CPU is memory management and shuffling data to the co-processor units!
 
-**Problems: Some combinations of input resolution and camera position and resolution don't work!**
-You will only see the test image of the Macro Silicon 2109 and no camera picture in picture. The script makes use of the hardware video encoders of the Jetson Nano and does not use any of the 128 CUDA cores with Embedded OpenGL for compositing. I can't find any documentation about the hardware video compositor and some combinations don't work and others, with the camera picture in picture in another position in the same resolution may work! The hardware encoder is not free programmable! That's why I add a list of tested presets. I can't test all combinations at once, sry.
-
-**List of tested combinations of framegrabber resolution, camera pip position and resolution:**
-(Uncomplete, will change in the future!)**
-[List of tested combinations of video in, out, camera resolutions, full screen or with background](https://github.com/NibbleHalfebyte/livestream_with_jetson/wiki/Problems-and-tested-combinations-of-resolutions)

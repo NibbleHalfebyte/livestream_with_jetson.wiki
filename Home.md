@@ -1,7 +1,5 @@
 # Video Game Capture with a NVIDIA Jetson Nano: Internet live streaming and compressed recording
 
-![Livestream with Jetson Rig](http://scontent-frt3-1.xx.fbcdn.net/v/t1.6435-9/170026888_1664290063959251_8379130102761248839_n.jpg?_nc_cat=102&ccb=1-3&_nc_sid=0debeb&_nc_ohc=9zdgWlYZ7PwAX_rUsFa&_nc_ht=scontent-frt3-1.xx&oh=9087833a8ba238efe07e63ea6e25ebc3&oe=60927087)
-
 Stream video games live with this [Linux](http://www.linux.org/) script to [Twitch TV](http://www.twitch.tv/) (or [YouTube](http://www.youtube.com/) with some modifications) and capture the video on usb memory stick or usb hard drive. This script is written for [NVIDIA Jetson Nano](http://developer.nvidia.com/embedded/jetson-nano-developer-kit) and makes use of the NVENC, NVJPEG hardware decoder and encoder units of the Jetson Nano. It captures any video game content from 480p to 1080p and encodes it into high quality H.264 video with 1080p@30 or 720p@30, AAC sound, into a Flash video container with a bandwidth of 4.5 mbits or 3.5 mbits for transfer to an ingest server.
 
 You need a NVIDIA Jetson Nano 4GB with display, keyboard, mouse and running X-Server. Flash a SD card (>32 GB) with [Jetpack](http://developer.nvidia.com/embedded/jetpack) 4.5.1 [Ubuntu](http://ubuntu.com/) 18.04 Linux for Jetson Nano. All you need is included in Jetpack 4.5.1. Then you need a USB sound card with some adapters, a [Macro Silicon 2109](https://www.youtube.com/watch?v=R4SXJMNywL4) HDMI2USB stick for around 15 $/€, a [Logitech C270](http://www.logitech.com/de-de/product/hd-webcam-c270) or better webcam with MJPEG video support and a USB3 memory stick or hard drive for recording (optional). A USB3 hub is a good investment, because the Jetson Nano 4 GB has only four USB3 inputs. **Very important: Don't forget to buy a 5.5 mm, 2.15 mm barrel jack power supply with minimal 5 Volt, 4 Ampere, (20 Watt,) if you use magnetic hard disc drives (up to 10 Watt for spin up from standby)!**
@@ -15,10 +13,14 @@ You need a NVIDIA Jetson Nano 4GB with display, keyboard, mouse and running X-Se
 * optional, analog video to HDMI converters
 * optional, Intel 8265NGW WiFi/Bluetooth Key-E M.2 module (others won't work with Ubuntu 18.04)
 
+![Livestream with Jetson Rig](http://scontent-frt3-1.xx.fbcdn.net/v/t1.6435-9/170026888_1664290063959251_8379130102761248839_n.jpg?_nc_cat=102&ccb=1-3&_nc_sid=0debeb&_nc_ohc=9zdgWlYZ7PwAX_rUsFa&_nc_ht=scontent-frt3-1.xx&oh=9087833a8ba238efe07e63ea6e25ebc3&oe=60927087)
+
 **Problems: Read Wiki sidebar, "[Problems and tested combinations of resolutions](https://github.com/NibbleHalfebyte/livestream_with_jetson/wiki/Problems-and-tested-combinations-of-resolutions)"**
 
 If you got everything plugged and together, log into your Jetson Nano. Create a user account with a home directory. Open an xterminal (or command line window) and enter, `git clone https://github.com/NibbleHalfebyte/livestream_with_jetson.git`, which will download the shell script into the directory `/home/<your user name>/livestream_with_jetson`. Change into this directory with cd (for change directory), `cd livestream_with_jetson` (TAB key will complete file and directory names). This directory includes _bg_black.0000.jpg_ (black background JPEG picture), _grid.0000.jpg_ (simple grid b/w background), _ingest_server.lst_ (a text copy of [http://twitchstatus.com/](https://twitchstatus.com/), a GNU Public Licence text, a _README.md_ text and the shell script _livestream_with_jetson.sh_.
 Make the shell script executable with the command `chmod a+x livestream_with_jetson`. After you've typed it check with `ls -l` (list with list option) if the script is executable. The output should look like: `"-rwxrwxr-x 1 yourname yourgroup 104136 Apr  3 14:07 livestream_with_jetson.sh"`. Run (start) the script from your terminal window inside its directory by typing `./livestream_with_jetson.sh` and pressing the return (or enter) key. The shell script is written in _POSIX_ shell (file ending `.sh` for _shell_ like _Royal Dutch_. (This oil company.)) and not bash, ash, zsh etc. A shell script is the UNI* version of a batch program under DOS.
+
+![With animated background, down scaled and webcam: Dishonored 2](http://scontent-frt3-2.xx.fbcdn.net/v/t1.6435-9/169995093_1664399730614951_4206250421478477522_n.jpg?_nc_cat=103&ccb=1-3&_nc_sid=0debeb&_nc_ohc=oddu02rgtZoAX97ScZH&_nc_ht=scontent-frt3-2.xx&oh=6a3c68ec59360f815cbb3deea1bd6afd&oe=6092D38F)
 
 The script will ask you a few questions and copy some files from its installation directory to `/home/<your username>/.config/livestream_with_jetson_conf`, which is a hidden configuration directory in your home directory (You can list it from there with `ls -al` and change into it with `cd`.). Please, if you install a new version of _livestream_with_jetson.sh_, backup and delete the file _videoconfig.cfg_ in this directory, `mv videoconfig.cfg videoconfig.cfg~` (move file to another directory or file name). Some details in the config file may have changed and can cause problems.
 
@@ -33,6 +35,8 @@ The first question for a new preset is your main video input or frame grabber. I
 
 Choose a figure from the table of possible input resolutions and press return (or enter). You can choose between 16 to 9 and 4 to 3 aspect ratio for old gaming consoles.
 If you use analog video input converted to HDMI with a converter you must crop the border of the video signal. Choose _YES_ or _no_ for cropping the border of the screen about 3.5%.
+
+![Screen crop with border, 4:3 aspect ratio and webcame: Mace Griffin: Bounty Hunter](http://scontent-frt3-1.xx.fbcdn.net/v/t1.6435-9/170084422_1664399773948280_3465332716049715356_n.jpg?_nc_cat=104&ccb=1-3&_nc_sid=0debeb&_nc_ohc=MWpP62NwpKwAX9tSAiY&_nc_ht=scontent-frt3-1.xx&oh=1184c9437c59c521f98bcd2ed7f66c60&oe=6093D666)
 
 Next you can choose between 1080p30 or 720p30 highly compressed H.264 video out to the ingest server. 1080p will be transmitted with 4.5 mbits and 720p with 3.5 mbits.
 
@@ -67,3 +71,4 @@ Have fun!
 The Ubuntu version for Jetson Nano has power savings enabled, because most people built edge applications and robots with it. To unlock the full CPU speed you must switch the power mode to MAXN. (Top left corner of the deskop, where you see NVIDIA symbol in the top menu bar.) It's better to run `jetson_clocks` from the commandline to disable dynamic clocking of the CPU, GPU and accelerator units. You can put it into a start up script `/etc/rc.local` to run it after every reboot.
 **Don't do any other task with the Jetson Nano**, when you run _livestream_with_jetson.sh_. It's an embedded computer and has not much more CPU compute power than a Raspberry Pi (4x1.5 GHz ARM Cortex). The only difference are the 128 CUDA GPU cores and the NVENC, NVDEC, NVJPEG co-processing units. The main task of the CPU is memory management and shuffling data to the co-processor units!
 
+![Fullscreen with webcam: Dishonored 2](http://scontent-frx5-1.xx.fbcdn.net/v/t1.6435-9/169790752_1664399657281625_4415532849553762887_n.jpg?_nc_cat=100&ccb=1-3&_nc_sid=0debeb&_nc_ohc=tVAYdTGTdAMAX_DxBD8&_nc_ht=scontent-frx5-1.xx&oh=efe716470d09a87f7e7e1bb498b227bf&oe=6094BC6F)

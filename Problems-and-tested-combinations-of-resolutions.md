@@ -3,7 +3,7 @@
 **Problems: Some combinations of input resolution and camera position and resolution don't work!**
 You will only see the test image of the Macro Silicon 2109 and no camera picture in picture. The script makes use of the hardware video encoders of the Jetson Nano and does not use any of the 128 CUDA cores with Embedded OpenGL for compositing. I can't find any documentation about the hardware video compositor and some combinations don't work and others, with the camera picture in picture in another position in the same resolution may work! The hardware encoder is not free programmable! That's why I add a list of tested presets. I can't test all combinations at once, sry.
 
-### Working combinations of resolutions, with and with no background (tested version 0.21-4):
+### Working combinations of resolutions, with and with no background (tested version 0.22):
 
 1920x1080 - 16:9 -> 1920x1080 - 16:9 (fullscreen):
 ------------------------------------------------------------------------------

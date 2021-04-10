@@ -1,7 +1,10 @@
 ### Problems and tested combinations of resolutions
 
-**Problems: Some combinations of input resolution and camera position and resolution don't work!**
-You will only see the test image of the Macro Silicon 2109 and no camera picture in picture. The script makes use of the hardware video encoders of the Jetson Nano and does not use any of the 128 CUDA cores with Embedded OpenGL for compositing. I can't find any documentation about the hardware video compositor and some combinations don't work and others, with the camera picture in picture in another position in the same resolution may work! The hardware encoder is not free programmable! That's why I add a list of tested presets. I can't test all combinations at once, sry.
+First, this is only important for people with different video sources and retro gaming consoles.
+
+**Problems: You've changed to another preset with other settings and another video input and/or camera resolution and you got only the test image from the HDMI2USB stick?**
+
+**VERY IMPORTANT: IF YOU'VE CHANGED THE VIDEO SETTINGS TO ANOTHER PRESET (RESOLUTION CHANGE), DO A REBOOT WITH HARD RESET (UNPLUG FROM POWER) BEFORE STREAMING! I CAN'T RESET THE NVENC, NVJPEG UNITS THROUGH A SOFTWARE FUNCTION AND IT KEEPS SOME OLD STUFF FROM THE PREVIOUSE SETTING IN ITS REGISTERS!**
 
 ### Working combinations of resolutions, with and with no background (tested version 0.22):
 

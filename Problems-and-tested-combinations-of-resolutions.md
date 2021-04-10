@@ -7,7 +7,7 @@ First, this is only important for people with different video sources and retro 
 **VERY IMPORTANT: IF YOU'VE CHANGED THE VIDEO SETTINGS TO ANOTHER PRESET (RESOLUTION CHANGE), DO A REBOOT WITH HARD RESET (UNPLUG FROM POWER) BEFORE STREAMING! I CAN'T RESET THE NVENC, NVJPEG UNITS THROUGH A SOFTWARE FUNCTION AND IT KEEPS SOME OLD STUFF FROM THE PREVIOUSE SETTING IN ITS REGISTERS!**
 
 ### Tested combinations of resolutions, with and with no background:
-(version 0.25-stable, others may work, too!)
+(Version 0.25-stable, other resolutions may work, too!)
 
 1920x1080 - 16:9 -> 1920x1080 - 16:9 (fullscreen):
 ------------------------------------------------------------------------------

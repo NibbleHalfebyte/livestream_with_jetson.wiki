@@ -15,7 +15,11 @@ You need a NVIDIA Jetson Nano 4GB with display, keyboard, mouse and running X-Se
 
 ![Livestream with Jetson Rig](http://scontent-frt3-1.xx.fbcdn.net/v/t1.6435-9/170026888_1664290063959251_8379130102761248839_n.jpg?_nc_cat=102&ccb=1-3&_nc_sid=0debeb&_nc_ohc=9zdgWlYZ7PwAX_rUsFa&_nc_ht=scontent-frt3-1.xx&oh=9087833a8ba238efe07e63ea6e25ebc3&oe=60927087)
 
-**Problems: Read Wiki sidebar, "[Problems and tested combinations of resolutions](https://github.com/NibbleHalfebyte/livestream_with_jetson/wiki/Problems-and-tested-combinations-of-resolutions)"**
+That's only important for people with different video sources and retro gaming consoles.
+
+**Problems: You've changed to another preset with other settings and another video input and/or camera resolution and you got only the test image from the HDMI2USB stick?**
+
+**VERY IMPORTANT: IF YOU'VE CHANGED THE VIDEO SETTINGS TO ANOTHER PRESET (RESOLUTION CHANGE), DO A REBOOT WITH HARD RESET (UNPLUG FROM POWER) BEFORE STREAMING! I CAN'T RESET THE NVENC, NVJPEG UNITS THROUGH A SOFTWARE FUNCTION AND IT KEEPS SOME OLD STUFF FROM THE PREVIOUSE SETTING IN ITS REGISTERS!**
 
 If you got everything plugged and together, log into your Jetson Nano. Create a user account with a home directory. Open an xterminal (or command line window) and enter, `git clone https://github.com/NibbleHalfebyte/livestream_with_jetson.git`, which will download the shell script into the directory `/home/<your user name>/livestream_with_jetson`. Change into this directory with cd (for change directory), `cd livestream_with_jetson` (TAB key will complete file and directory names). This directory includes _bg_black.0000.jpg_ (black background JPEG picture), _grid.0000.jpg_ (simple grid b/w background), _ingest_server.lst_ (a text copy of [http://twitchstatus.com/](https://twitchstatus.com/), a GNU Public Licence text, a _README.md_ text and the shell script _livestream_with_jetson.sh_.
 Make the shell script executable with the command `chmod a+x livestream_with_jetson`. After you've typed it check with `ls -l` (list with list option) if the script is executable. The output should look like: `"-rwxrwxr-x 1 yourname yourgroup 104136 Apr  3 14:07 livestream_with_jetson.sh"`. Run (start) the script from your terminal window inside its directory by typing `./livestream_with_jetson.sh` and pressing the return (or enter) key. The shell script is written in _POSIX_ shell (file ending `.sh` for _shell_ like _Royal Dutch_. (This oil company.)) and not bash, ash, zsh etc. A shell script is the UNI* version of a batch program under DOS.

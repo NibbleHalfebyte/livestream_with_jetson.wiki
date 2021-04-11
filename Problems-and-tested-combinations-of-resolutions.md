@@ -1,10 +1,10 @@
 ### Problems and tested combinations of resolutions
 
-First, this is only important for people with different video sources and retro gaming consoles.
+First, this is only important for people with different video sources and retro gaming consoles. This resolutions and settings are tested. If they don't work, check your configuration of the preset and if this doesn't change anything try the things in the description.
 
 **Problems: You've changed to another preset with other settings and another video input and/or camera resolution and you got only the test image from the HDMI2USB stick?**
 
-**VERY IMPORTANT: IF YOU'VE CHANGED THE VIDEO SETTINGS TO ANOTHER PRESET (RESOLUTION CHANGE), DO A REBOOT WITH HARD RESET (UNPLUG FROM POWER) BEFORE STREAMING! I CAN'T RESET THE NVENC, NVJPEG UNITS THROUGH A SOFTWARE FUNCTION AND IT KEEPS SOME OLD STUFF FROM THE PREVIOUSE SETTING IN ITS REGISTERS!**
+IMPORTANT: IF THE ENCODER GETS STUCK AND YOU GET ONLY THE TEST IMAGE OF THE HDMI2USB STICK, BECAUSE YOU'VE SWITCHED TO ANOTHER PRESET TRY FOLLOWING. CREATE THE SAME RESOLUTION SETUP AGAIN AND MOVE THE PIP CAMERA INTO ANOHTER CORNER (I know sounds stupid.) AND TRY IT AGAIN! WHAT I'VE DONE WAS EDITING THE VIDEOCONFIG.CFG AND MOVED THE CAMERA TO ANOTHER POSITON (Keywords, topleft, topright, bottomleft, bottomright), BUT DON'T CHANGE ANYTHING ELSE! IF THIS DON'T WORK DO A REBOOT WITH HARD RESET (UNPLUG FROM POWER) BEFORE STREAMING! (I really don't know why this happens and I had the same problem with the Jetson Utilities (some C++ utilities and examples). After some here and there switching I got the video input back.)
 
 ### Tested combinations of resolutions, with and with no background:
 (Version 0.25-stable, other resolutions may work, too!)

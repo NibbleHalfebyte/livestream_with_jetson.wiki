@@ -49,7 +49,7 @@ In the next dialog you will be asked about brightness, contrast, saturation and 
 
 I prefer (Macro Silicon 2109 15 bucks capture stick):
 * brightness=1 (default is too dark)
-* contrast=127 (default)
+* contrast=127 (default is too high)
 * saturation=137 (default is too high)
 * hue=0 (default)
 
